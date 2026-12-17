@@ -46,3 +46,8 @@
 | S_ALL_RED     | 2 clock cycles | S_B_GREEN  | RED    | RED    |
 | S_B_GREEN     | 30 clock cycles| S_B_YELLOW | RED    | GREEN  |
 | S_B_YELLOW    | 5 clock cycles | S_ALL_RED  | RED    | YELLOW |
+
+
+
+# FSM Type: Moore Machine
+We chose a Moore machine for this design because the traffic light outputs depend solely on the current state. This ensures stable transitions and prevents unexpected light glitches.
