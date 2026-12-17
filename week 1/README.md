@@ -37,11 +37,12 @@
 
 
    #state table
-| Current State | Condition | Next State | Road A | Road B |
-|---|---|---|---|---|
-| S_RESET | Reset released | S_A_GREEN | RED | RED |
-| S_A_GREEN | 30 clock cycles | S_A_YELLOW | GREEN | RED |
-| S_A_YELLOW | 5 clock cycles | S_ALL_RED | YELLOW | RED |
-| S_ALL_RED | 2 clock cycles | S_B_GREEN | RED | RED |
-| S_B_GREEN | 30 clock cycles | S_B_YELLOW | RED | GREEN |
-| S_B_YELLOW | 5 clock cycles | S_ALL_RED | RED | YELLOW |
+
+| Current State | Condition      | Next State | Road A | Road B |
+
+| S_RESET       | Reset released | S_A_GREEN  | RED    | RED    |
+| S_A_GREEN     | 30 clock cycles| S_A_YELLOW | GREEN  | RED    |
+| S_A_YELLOW    | 5 clock cycles | S_ALL_RED  | YELLOW | RED    |
+| S_ALL_RED     | 2 clock cycles | S_B_GREEN  | RED    | RED    |
+| S_B_GREEN     | 30 clock cycles| S_B_YELLOW | RED    | GREEN  |
+| S_B_YELLOW    | 5 clock cycles | S_ALL_RED  | RED    | YELLOW |
