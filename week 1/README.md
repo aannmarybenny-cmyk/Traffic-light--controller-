@@ -7,7 +7,8 @@
 - **S_B_YELLOW**: Road A has red, Road B has yellow.
 - **S_ALL_RED_2**: Transition state, both roads red.
 
-   | Current State | Road A | Road B | Timer (Clock Cycles) | Next State |
+   ##state table
+| Current State | Road A | Road B | Timer (Clock Cycles) | Next State |
 |---|---|---|---:|---|
 | S_RESET | RED | RED | Reset released | S_A_GREEN |
 | S_A_GREEN | GREEN | RED | 30 | S_A_YELLOW |
